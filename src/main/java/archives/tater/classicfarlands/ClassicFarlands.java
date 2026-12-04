@@ -61,7 +61,7 @@ public class ClassicFarlands implements ModInitializer {
                 Lifetime.PERSISTENT,
                 ErrorPolicy.THROW,
                 "Modify Overworld Noise",
-                index -> OVERWORLD_NOISES.contains(index.id()),
+                index -> CONFIG.classicShape && OVERWORLD_NOISES.contains(index.id()),
                 context -> {
                     context.setFile(DensityJsonUtil.modifyFinalDensity(context.getFile(), 4 * (CONFIG.distance / 4) - 3));
                 }

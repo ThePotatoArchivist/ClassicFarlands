@@ -9,4 +9,7 @@ public class ClassicFarlandsConfig extends WrappedConfig {
 
     @Comment("If aquifers should be disabled in the Far Lands")
     public boolean disableAquifers = false;
+
+    @Comment("If terrain shape should be modified to look like the classic Far Lands")
+    public boolean classicShape = true;
 }
